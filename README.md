@@ -6,6 +6,16 @@
 
 <br /><br />
 
+<!-- speclens-destaque -->
+<h2>Em destaque · SpecLens</h2>
+<p>Auditoria visual de acessibilidade, desempenho e responsividade, com capturas anotadas e patches copiáveis.</p>
+<a href="https://github.com/lucshllw/speclens">
+  <img src="https://raw.githubusercontent.com/lucshllw/speclens/main/qa/evidencias-visuais/workbench-1440-actual.png" alt="SpecLens · mesa de auditoria com pinos e inspector de correções" width="720" />
+</a>
+<p><a href="https://github.com/lucshllw/speclens"><strong>Ver o repositório do SpecLens</strong></a></p>
+<br />
+<!-- /speclens-destaque -->
+
 <img src="assets/header-works.svg" alt="02 // Selected Work" width="100%" />
 
 <p align="center">
